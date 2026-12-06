@@ -1,0 +1,8 @@
+{
+  "name": "DMail — Autonomous Multi-Account Outreach",
+  "description": "Autonomous multi-account cold email outreach platform with smart Gmail API rotation, Gemini AI personalization, spam analysis, and unified buyer inbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
